@@ -353,8 +353,10 @@ hr {
   background: var(--quote-bg);
   border-left: 3px solid var(--quote-bar);
   border-radius: 0 4px 4px 0;
-  font-size: 14px;
-  line-height: 1.55;
+  /* serif only here, to set the summaries apart from the sans-serif page */
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.5;
 }
 
 /* --------------- */
