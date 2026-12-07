@@ -228,32 +228,51 @@ hr {
   margin-bottom: 18px;
 }
 
-.directions li {
-  margin-bottom: 12px;
+/* Research directions: one block per direction, with a blue bar and a title line */
+.directions {
+  list-style: none;
+  padding-left: 0;
 }
 
-/* "Key works" line under each research direction (_includes/key_works.html) */
+.directions li {
+  margin-bottom: 22px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.direction-title {
+  font-size: 17.5px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+/* "Key works" under each direction (_includes/key_works.html), one light-blue tag per work */
 .key-works {
   font-size: 14.5px;
   line-height: 1.55;
-  margin-top: 3px;
+  margin-top: 6px;
 }
 
 .key-works .kw-label {
+  font-size: 11.5px;
   font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-right: 6px;
+}
+
+.key-works .kw {
+  display: inline-block;
+  white-space: nowrap;
+  background: #ebf6fe;
+  border-radius: 12px;
+  padding: 1px 10px;
+  margin: 4px 6px 0 0;
 }
 
 .kw-award {
   color: var(--award-text);
   font-weight: 600;
-}
-
-.key-works .kw {
-  white-space: nowrap;
-}
-
-.kw-sep {
-  padding: 0 2px;
 }
 
 .news-item {
@@ -429,6 +448,10 @@ footer.container {
 
   .hero-links {
     justify-content: center;
+  }
+
+  .directions li {
+    padding-left: 12px;
   }
 
   .news-item {
