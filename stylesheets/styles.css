@@ -3,6 +3,24 @@
 /* Change --accent to recolour the whole site.                   */
 /* ------------------------------------------------------------- */
 
+/* TeX Gyre Pagella (a free Palatino, as in the CV and research statement), self-hosted;
+   used only for the name, position, headings and paper summaries. License: GUST-FONT-LICENSE.txt */
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: url("../assets/fonts/tex-gyre-pagella/texgyrepagella-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TeX Gyre Pagella";
+  src: url("../assets/fonts/tex-gyre-pagella/texgyrepagella-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --text: #000;
   --accent: #0b57d0;
@@ -12,6 +30,7 @@
   --award-text: #8a4b00;
   --award-bg: #fff1dc;
   --width: 780px;
+  --serif: "TeX Gyre Pagella", Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
 }
 
 * {
@@ -43,15 +62,17 @@ h1, h2, h3, h4 {
 }
 
 h1 {
-  font-size: 34px;
-  letter-spacing: -0.015em;
+  font-family: var(--serif);
+  font-size: 38px;
+  font-weight: 400;
   margin: 0 0 20px;
 }
 
 /* Section headings: large, with a full-width rule underneath */
 h2 {
-  font-size: 25px;
-  letter-spacing: -0.01em;
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
   margin: 36px 0 14px;
   padding-bottom: 6px;
   border-bottom: 1px solid var(--rule);
@@ -150,8 +171,8 @@ hr {
 
 .topnav .site-name {
   color: var(--text);
-  font-weight: 700;
-  font-size: 17px;
+  font-family: var(--serif);
+  font-size: 19px;
 }
 
 .topnav ul {
@@ -201,7 +222,8 @@ hr {
 }
 
 .hero .role {
-  font-size: 18px;
+  font-family: var(--serif);
+  font-size: 19px;
   margin-bottom: 10px;
 }
 
@@ -241,7 +263,8 @@ hr {
 }
 
 .direction-title {
-  font-size: 17.5px;
+  font-family: var(--serif);
+  font-size: 18.5px;
   font-weight: 700;
   margin-bottom: 2px;
 }
@@ -372,8 +395,8 @@ hr {
   background: var(--quote-bg);
   border-left: 3px solid var(--quote-bar);
   border-radius: 0 4px 4px 0;
-  /* serif only here, to set the summaries apart from the sans-serif page */
-  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  /* serif, like the headings, to set the summaries apart from the sans-serif text */
+  font-family: var(--serif);
   font-size: 15.5px;
   line-height: 1.5;
 }

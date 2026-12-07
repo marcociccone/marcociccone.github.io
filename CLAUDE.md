@@ -56,6 +56,7 @@ Pages like `papers.html` invoke this include by passing filtered data (e.g. `inc
 ### Layout and Navigation
 
 - Single-column layout: `_layouts/default.html`, top nav in `_includes/header.html`, footer in `_includes/footer.html`, all styles in `stylesheets/styles.css` (the `--accent` variable sets the link colour).
+- Fonts: the system sans-serif for text; self-hosted TeX Gyre Pagella (`assets/fonts/tex-gyre-pagella/`, the `--serif` variable) for the name, position, headings, research direction titles and paper summaries, matching the Palatino of the CV and research statement.
 - The nav lists every page with a `title`; an optional `nav:` front-matter key overrides the label (the home page uses `nav: About`). The CV link is added in `header.html`.
 - The CV and research statement are always `assets/cv-ciccone.pdf` and `assets/rs-ciccone.pdf`; replace the files, keep the names.
 
