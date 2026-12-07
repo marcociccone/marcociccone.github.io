@@ -1,26 +1,49 @@
 ---
-title: Talks
+title: Talks & Teaching
 layout: default
 ---
+{% assign people = site.data.people %}
+<h2 id="tutorials">Tutorials</h2>
+<div class="papers">
+    <div class="paper">
+        <div class="paper-title"><a href="https://neurips.cc/virtual/2025/loc/san-diego/109593">Model Merging: Theory, Practice and Applications</a></div>
+        <div class="paper-authors"><span class="me">Marco Ciccone</span>, {{ people.ehghaghi.name }}, {{ people.raffel.name }}</div>
+        <div class="paper-meta">
+            <span class="venue">NeurIPS 2025</span> <span class="award">Tutorial</span>
+            <span class="paper-links">{% include link.html name="Slides" href="assets/talks/merging-tutorial-neurips2025.pdf" %}</span>
+        </div>
+    </div>
+    <div class="paper">
+        <div class="paper-title"><a href="https://github.com/m2lschool/tutorials2022">Graph Neural Networks (Colab lab)</a></div>
+        <div class="paper-meta">
+            <span class="venue">Mediterranean Machine Learning (M2L) School 2022</span> &middot; Lab instructor
+            <span class="paper-links">{% include link.html name="Materials" href="https://github.com/m2lschool/tutorials2022" %}</span>
+        </div>
+    </div>
+    <div class="paper">
+        <div class="paper-title"><a href="https://github.com/m2lschool/tutorials2021">Variational Auto-Encoders (Colab lab)</a></div>
+        <div class="paper-meta">
+            <span class="venue">Mediterranean Machine Learning (M2L) School 2021</span> &middot; Lab instructor
+            <span class="paper-links">{% include link.html name="Materials" href="https://github.com/m2lschool/tutorials2021" %}</span>
+        </div>
+    </div>
+</div>
 
-<p>I am not currently teaching any course.</p>
-
-<h3>Talks</h3>
+<h2>Invited Talks</h2>
 <ul>
     <li>{% include link.html name="The Many Faces of Heterogeneity: Federated, Continual, and Modular Learning" href="assets/talks/simons-fl_feb2026.pdf" %}, Simons Institute, Feb 2026</li>
-    <li>{% include link.html name="Model Merging: Foundations, Practice and Applications" href="assets/talks/merging-tutorial-neurips2025.pdf" %}, NeurIPS Tutorial 2025</li>
     <li>{% include link.html name="BOOM: Scaling LLMs Training Across Public Supercomputers" href="assets/talks/boom-scaling-laws-workshop_2025.pdf" %}, 8th Scaling Laws Workshop, NeurIPS 2025</li>
     <li>{% include link.html name="Accelerating Convergence in real-world Federated Learning" href="assets/talks/vector-pres_2024.pdf" %}, Vector Institute 2024</li>
     <li>{% include link.html name="Deep Learning 101: from zero to hero" href="assets/talks/bocconi-DL101_2023.pdf" %}, Bocconi 2023</li>
     <li>{% include link.html name="Seminar on Adversarial Examples" href="assets/talks/review_adv_ex.pdf" %}</li>
 </ul>
 
-<h3>Deep Learning 2017/2018 (Ph.D course)</h3>
+<h2>Deep Learning 2017/2018 (Ph.D course)</h2>
 <ul>
     <li>{% include link.html name="[Guest Lecture] On the importance of depth and skip connections" href="assets/teaching/dl2018/dl2018-talk_skip_depth.pdf" %}</li>
 </ul>
 
-<h3>Cognitive Robotics 2016/2017 (M.Sc course)</h3>
+<h2>Cognitive Robotics 2016/2017 (M.Sc course)</h2>
 <ul>
     <li>{% include link.html name="Course Introduction"  href="assets/teaching/cognitive2017/0-intro-dl.pdf" %}</li>
     <li>{% include link.html name="From Linear Models to Deep Neural Networks" href="assets/teaching/cognitive2017/1-deep-nns.pdf" %}</li>

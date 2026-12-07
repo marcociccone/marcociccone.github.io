@@ -20,6 +20,10 @@
   link: "https://arxiv.org/abs/2602.02680"
   appendix:
   bibtex: "bibtex/zaccone2026flexrank.html"
+  short: "FlexRank"
+  area: efficient
+  selected: true
+  tldr: "Decomposes a pre-trained model into nested low-rank components, giving a family of weight-sharing submodels that fit different deployment budgets."
   award: "Spotlight"
   authors:
     - zaccone
@@ -33,6 +37,8 @@
   link: "https://arxiv.org/abs/2602.12323"
   appendix:
   bibtex: "bibtex/liu2026recycling.html"
+  short: "Recycling LoRAs"
+  area: modular
   award:
   authors:
     - liuhk
@@ -48,6 +54,10 @@
   link: "https://openreview.net/forum?id=RzYXb5YWBs"
   appendix:
   bibtex: "bibtex/jeddi2026loopformer.html"
+  short: "LoopFormer"
+  area: efficient
+  selected: true
+  tldr: "A looped language model that adapts its computational depth, running more or fewer iterations depending on the available compute."
   award:
   authors:
     - jeddi
@@ -60,6 +70,8 @@
   link: https://arxiv.org/abs/2510.09658
   appendix:
   bibtex: "bibtex/rinaldi2026gradient.html"
+  short: "GradFix"
+  area: modular
   award:
   authors:
     - rinaldi
@@ -90,6 +102,10 @@
   link: "https://openreview.net/forum?id=LNoFjcLywb"
   appendix:
   bibtex: "bibtex/zaccone2025ghbm.html"
+  short: "GHBM"
+  area: collaborative
+  selected: true
+  tldr: "Generalizes heavy-ball momentum over a window of past rounds, effectively recovering full participation even when only a few clients participate in each round."
   award:
   authors:
     - zaccone
@@ -117,6 +133,10 @@
   link: "https://openreview.net/forum?id=TDyE2iuvyc"
   appendix:
   bibtex: "bibtex/iurada2025talos.html"
+  short: "TaLoS"
+  area: modular
+  selected: true
+  tldr: "Sparse fine-tuning that updates only the parameters least important to the model's general behavior, so that specialists can be merged with less interference."
   award:
   authors:
     - iurada
@@ -129,6 +149,8 @@
   link: "https://arxiv.org/abs/2412.03752"
   appendix:
   bibtex: "bibtex/caldarola2025beyond.html"
+  short: "FedGLOSS"
+  area: collaborative
   award:
   authors:
     - caldarola
@@ -142,6 +164,8 @@
   link: "https://arxiv.org/abs/2406.01116"
   appendix:
   bibtex: "bibtex/fani2024fed3r.html"
+  short: "Fed3R"
+  area: collaborative
   award:
   authors:
     - fani
@@ -224,6 +248,10 @@
   link: "https://arxiv.org/pdf/2203.11834.pdf"
   appendix:
   bibtex: "bibtex/caldarola2022improving.html"
+  short: "FedSAM"
+  area: collaborative
+  selected: true
+  tldr: "Shows that data heterogeneity pushes federated models towards sharp minima, and brings sharpness-aware optimization to federated learning."
   award:
   authors:
     - caldarola
@@ -369,6 +397,10 @@
   link: http://papers.nips.cc/paper/7566-nais-net-stable-deep-networks-from-non-autonomous-differential-equations.pdf
   appendix: http://papers.nips.cc/paper/7566-nais-net-stable-deep-networks-from-non-autonomous-differential-equations-supplemental.zip
   bibtex: bibtex/ciccone2018naisnet.html
+  short: "NAIS-Net"
+  area: efficient
+  selected: true
+  tldr: "A looped network that introduces input injection, feeding the input back in at every iteration, with stability guarantees that let the number of iterations adapt to each input."
   award:
   authors:
     - ciccone

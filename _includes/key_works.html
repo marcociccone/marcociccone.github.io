@@ -1,0 +1,5 @@
+{% comment %}
+    Inline list of the papers tagged `area: <include.area>` in the paper data files,
+    shown under each research direction on the home page as "short name (venue year)".
+    Each tagged paper should also have a `short` name (e.g. the method name).
+{% endcomment %}{% assign all_papers = site.data.conferences | concat: site.data.journals | concat: site.data.workshops %}{% assign area_papers = all_papers | where: "area", include.area %}{% for paper in area_papers %}<span class="kw"><a href="{{ paper.link }}">{{ paper.short | default: paper.title }}</a> ({{ paper.venue }} {{ paper.year }}{% if paper.award %}, <span class="kw-award">{{ paper.award | strip_html }}</span>{% endif %})</span>{% unless forloop.last %} <span class="kw-sep">&middot;</span> {% endunless %}{% endfor %}

@@ -1,23 +1,15 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
-    <!-- INCLUDE CSS etc-->
     {% include head.html %}
 
-    <!-- ALL CONTENT -->
-    <div class="wrapper">
-    <!-- BODY -->
     <body>
-
-    <!-- HEADER and NAV-->
     {% include header.html %}
 
-    <!-- BODY -->
-    <section>
+    <main class="container">
+        {% unless page.url == "/" %}<h1>{{ page.title }}</h1>{% endunless %}
         {{ content }}
-    </section>
-    </body>
+    </main>
 
-    <!-- FOOTER -->
     {% include footer.html %}
-    </div>
+    </body>
 </html>

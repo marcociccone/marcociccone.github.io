@@ -1,49 +1,4 @@
-/* --------------- */
-/* --- NAV BAR --- */
-/* --------------- */
-
-body
-{
-  background-color: #fff;
-  padding:50px;
-  font: 16px/1.5 -apple-system, Roboto, BlinkMacSystemFont, "Segoe UI", Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
-  color:#333333;
-  font-weight:400;
-}
-
-/* Change some things if user is on a phone */
-
-.navbar.navbar
-{
-  width:260px;
-  margin-top:-16px;
-  font-size: 18px;
-  text-align: center;
-  list-style-type: none;
-  white-space: nowrap;
-}
-
-.navbar_li.navbar_li
-{
-  /*display: inline;*/
-  margin-bottom: 7px; /* Adds space between each nav item */
-  /*font-weight: lighter;*/
-  margin-right:36px;
-}
-
-.navbar_li a:hover,
-.navbar_li a:focus
-{
-  border-bottom-style: solid;
-  border-top-style: solid;
-  border-width: 1px;
-  color: #80CCFF;
-}
-
-#selected
-{
-  text-decoration: underline;
-}
+/* Base layout, sidebar, navbar and paper styles live in styles.css. */
 
 .workPicture
 {
@@ -53,46 +8,6 @@ body
   margin-right:24px;
   object-fit: cover;
 }
-
-/* --------------
-/* --- PAPERS --- */
-/* -------------- */
-
-
-/* PAPERS PAGE */
-.paper_line
-{
-  margin-left: 20px;
-  margin-right: 20px;
-  padding-right: 20px;
-  text-align: left;
-}
-
-.paper_title
-{
-  margin-left: 60px;
-  margin-right: 20px;
-  padding-right: 20px;
-  text-align: left;
-  font-weight: 800;
-}
-
-#forthcomingFont
-{
-    color:#d65151 !important;
-}
-
-#bibtexFont
-{
-  font-size: 10px;
-  color:#9AC39D !important;
-}
-
-#appendixFont
-{
-  color:#E8AB6B !important;
-}
-
 
 /* ---------------- */
 /* --- PICTURES --- */
@@ -113,8 +28,6 @@ body
 /* --- BLOG --- */
 /* ------------ */
 
-
-
 #blognav
 {
   float:right;
@@ -132,9 +45,7 @@ body
 
 #allPostList
 {
-  /*margin-left:20px;*/
   line-height: 24px;
-  /*text-align: justify;*/
 }
 
 #blognavHeader
@@ -169,13 +80,8 @@ body
 /* --- MOBILE --- */
 /* -------------- */
 
-@media only screen  and (max-device-width: 600px)
+@media only screen and (max-width: 600px)
 {
- .navbar_li.navbar_li {
-    margin-left:48px !important;
-    /*margin-right:20px !important;*/
-    text-align: left;
- }
  .workPicture {
   width: 0px !important;
   margin-right:0px;

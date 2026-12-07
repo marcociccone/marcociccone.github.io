@@ -1,6 +1,9 @@
-<footer>
-    <br>
-    <p style="line-height: 1.2;" align=middle><small>Theme <a href="https://github.com/marcociccone/minimal">based</a> on <a href="https://github.com/david-abel/minimal">David Abel's version</a>
-    of <a href="https://github.com/orderedlist/minimal">minimal</a> <br>
-    Copyright Marco Ciccone 2020</small></p>
+<footer class="container">
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }} &middot; name.surname AT vectorinstitute.ai</span>
+    <span class="footer-links">
+        <a href="https://scholar.google.com/citations?user={{ site.author.scholar }}">Scholar</a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+        <a href="https://twitter.com/{{ site.author.twitter }}">Twitter</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+    </span>
 </footer>

@@ -1,66 +1,58 @@
+{% comment %}
+  Renders a list of papers. Parameters:
+    title  - section heading
+    papers - list of papers from _data/*.yml
+    tldr   - if true, show each paper's one-line `tldr` summary
+    variant - optional extra CSS class on the list (e.g. "selected" for the home page)
+{% endcomment %}
 {% assign people = site.data.people %}
 
-{% if include.papers %}
-<h3>{{ include.title }}</h3>
+{% if include.papers and include.papers.size > 0 %}
+<h2>{{ include.title }}</h2>
+<div class="papers{% if include.variant %} {{ include.variant }}{% endif %}">
     {% for paper in include.papers %}
-        <!-- Paper  -->
-        <div class='paper_line'>
-            {% if paper.link %}
-                <a href="{{paper.link}}">{{ paper.title }}</a>.
-            {% else %}
-                <a id="forthcomingFont" href="{{paper.link}}">{{ paper.title }}</a>.
-            {% endif %}
+    <div class="paper">
+        <div class="paper-title">{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</div>
 
-            {% if paper.appendix %}<a id="appendixFont" href="{{paper.appendix}}">Appendix</a>{% endif %}
-            <a id="bibtexFont" href="{{ paper.bibtex }}">BibTex</a></div>
-        <!-- Authors -->
-        <div class='paper_line'>
+        <div class="paper-authors">
             {% assign authors = '' | split: '' %}
             {% for key in paper.authors %}
-                <!-- Add "*" if more than one first author -->
-                {% if paper.first contains key %}
-                    {% assign is_first = "*" %}
-                {% else %}
-                    {% assign is_first = "" %}
-                {% endif %}
-
-                <!-- Add "†" if more than one senior advisor-->
-                {% if paper.senior contains key %}
-                    {% assign is_senior = "&dagger;" %}
-                {% else %}
-                    {% assign is_senior = "" %}
-                {% endif %}
-
-                <!-- Highlight "me" as author with any style and add complete name to the list -->
+                {% if paper.first contains key %}{% assign is_first = "*" %}{% else %}{% assign is_first = "" %}{% endif %}
+                {% if paper.senior contains key %}{% assign is_senior = "&dagger;" %}{% else %}{% assign is_senior = "" %}{% endif %}
                 {% if key == site.author.me %}
-                    {% assign auth = "<b>" | append: people[key].name | append: "</b>" | append: is_first | append: is_senior %}
+                    {% assign auth = "<span class='me'>" | append: people[key].name | append: "</span>" | append: is_first | append: is_senior %}
                 {% else %}
-                    {% assign auth = people[key].name | append: is_first| append: is_senior %}
+                    {% assign auth = people[key].name | append: is_first | append: is_senior %}
                 {% endif %}
                 {% assign authors = authors | push: auth %}
             {% endfor %}
-            <!-- Create a string of authors -->
             {{ authors | join: ", " }}
-
-            <!-- Create a string of Advisors (only if is thesis) -->
             {% if paper.advisors %}
                 {% assign advisors = '' | split: '' %}
                 {% for key in paper.advisors %}
                     {% assign adv = people[key].title | append: people[key].name %}
                     {% assign advisors = advisors | push: adv %}
                 {% endfor %}
-                Advised by {{ advisors | join: ", " }}
+                &middot; Advised by {{ advisors | join: ", " }}
             {% endif %}
         </div>
 
-        <!-- Venue -->
-        <div class='paper_line'>
-            <i>{{ paper.venue }}, {{paper.year}}{% if paper.award %} ({{ paper.award }}){% endif %}</i>
+        <div class="paper-meta">
+            {%- comment -%} Short venues read "ICML 2026"; longer ones keep a comma before the year. {%- endcomment -%}
+            <span class="venue">{{ paper.venue }}{% if paper.venue contains " " %},{% endif %} {{ paper.year }}</span>
+            {% if paper.award and paper.award contains "<a" %}{% elsif paper.award %}<span class="award">{{ paper.award | strip_html }}</span>{% endif %}
             {% if paper.early.link %}
-                (Earlier version: <a href="{{paper.early.link}}">{{ paper.early.venue}}</a>)
+                <span class="early">Earlier version: <a href="{{ paper.early.link }}">{{ paper.early.venue }}</a></span>
             {% endif %}
+            <span class="paper-links">
+                {%- if paper.link %}<a href="{{ paper.link }}">Paper</a>{% endif %}
+                {% if paper.appendix %}<a href="{{ paper.appendix }}">Appendix</a>{% endif %}
+                {% if paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
+                {% if paper.award contains "<a" %}{{ paper.award | replace: "</br>", "" | replace: "[", "" | replace: "]", "" }}{% endif -%}
+            </span>
         </div>
-        <br>
+        {% if include.tldr and paper.tldr %}<blockquote class="paper-tldr">{{ paper.tldr }}</blockquote>{% endif %}
+    </div>
     {% endfor %}
-
+</div>
 {% endif %}

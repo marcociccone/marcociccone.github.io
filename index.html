@@ -1,5 +1,6 @@
 ---
 title: Home
+nav: About
 layout: default
 redirect_from:
   - /about
@@ -7,46 +8,65 @@ redirect_from:
 ---
 
 {% assign people = site.data.people %}
-{% assign matteo = "Prof. " | append: people.matteucci.name %}
-{% assign carlo = "Prof. " | append: people.ciliberto.name %}
-{% assign jonathan = people.masci.name %}
+
+<div class="hero">
+    <img class="portrait" src="images/portrait.jpg" alt="Portrait of Marco Ciccone">
+    <div class="hero-text">
+        <h1>Marco Ciccone</h1>
+        <div class="role">Distinguished Postdoctoral Fellow, Vector Institute</div>
+        <div class="hero-links">
+            <a href="assets/cv-ciccone.pdf"><i class="ai ai-cv"></i> CV</a>
+            <a href="https://scholar.google.com/citations?user={{ site.author.scholar }}"><i class="ai ai-google-scholar"></i> Scholar</a>
+            <a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://twitter.com/{{ site.author.twitter }}"><i class="fab fa-twitter"></i> Twitter</a>
+            <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+        <div class="email">name.surname AT vectorinstitute.ai</div>
+    </div>
+</div>
+
+<p class="job-market">
+    <b>I am on the academic job market (2026&ndash;2027)</b>, and I am also open to industry research roles closely aligned with my research.
+    Here are my {% include link.html name="CV" href="assets/cv-ciccone.pdf" %} and
+    {% include link.html name="research statement" href="assets/rs-ciccone.pdf" %}.
+    Please get in touch if you think I would be a good fit for your department or team.
+</p>
 
 <p>
-    I am a Postdoctoral Fellow at {% include link.html name="Vector Institute" href="https://vectorinstitute.ai" %} in Toronto working with {% include link.html name="Colin Raffel" href="https://colinraffel.com" %}.</br>
+    I work with {% include link.html name="Colin Raffel" href="https://colinraffel.com" %} at the
+    {% include link.html name="Vector Institute" href="https://vectorinstitute.ai" %} in Toronto.
+    Before, I was an {% include link.html name="ELLIS" href="https://ellis.eu/" %} Postdoctoral Researcher at Politecnico di Torino and University College London (UCL).
+    I received my Ph.D. in Computer Science from Politecnico di Milano, advised by
+    {% include link.html name=people.matteucci.name href=people.matteucci.scholar %} and
+    {% include link.html name=people.masci.name href=people.masci.scholar %},
+    working on iterative and conditional computation for visual models.
+    During my Ph.D., I was also a research intern at {% include link.html name="NVIDIA" href="https://www.nvidia.com/en-us/research" %}
+    and {% include link.html name="NNAISENSE" href="https://nnaisense.com" %}.
+    Previously, I proudly worked on the development of {% include link.html name="Horus" href="https://www.youtube.com/watch?v=9TEJC5fXnu8" %}.
+    I also served as Competition Track co-chair at NeurIPS 2021, 2022, and 2023.
 </p>
+
+<h2>Research</h2>
 <p>
-    Before, I was an {% include link.html name="ELLIS" href="https://ellis.eu/" %} Postdoctoral Researcher at Politecnico di Torino and University College London (UCL).</br>
-    I received my Ph.D. in Computer Science at Politecnico di Milano advised by
-    {% include link.html name=matteo href=people.matteucci.scholar short=people.matteucci.name %} and {% include link.html name=jonathan href=people.masci.scholar short=people.masci.name %} working on iterative and conditional computation for visual models. </br>
-    During my Ph.D., I was also a research intern at {% include link.html
-    name="NVIDIA" href="https://www.nvidia.com/en-us/research" %} and
-    {% include link.html name="NNAISENSE" href="https://nnaisense.com" %}.<br>
-    Previously, I proudly worked at the development of {% include link.html
-    name="Horus" href="https://www.youtube.com/watch?v=9TEJC5fXnu8" %}.
+    My research makes AI development <b>collaborative and modular</b>, towards systems that are more reliable, efficient, and easier to control.
+    My long-term goal is a future where developers with limited resources can jointly build and maintain frontier AI, making its development open, auditable, and shaped by broad participation.
 </p>
+<ul class="directions">
+    <li><b>Collaborative learning.</b>
+        Improving generalization, convergence speed, and communication efficiency in <i>realistic</i> decentralized training,
+        where clients (devices, institutions, or compute clusters) participate intermittently, with heterogeneous data and compute.
+        <div class="key-works"><span class="kw-label">Key works:</span> {% include key_works.html area="collaborative" %}</div></li>
+    <li><b>Modular model development.</b>
+        Bringing modular design to machine learning, so that data sources can be added, rebalanced, replaced, or excluded
+        without retraining the whole model from scratch, and components trained by different people can be reused and combined.
+        <div class="key-works"><span class="kw-label">Key works:</span> {% include key_works.html area="modular" %} <span class="kw-sep">&middot;</span> <span class="kw"><a href="https://neurips.cc/virtual/2025/loc/san-diego/109593">Model Merging Tutorial</a> (NeurIPS 2025)</span> <span class="kw-sep">&middot;</span> <span class="kw"><a href="https://sites.google.com/view/mcdc2025/home">Modularity Workshop</a> (ICLR 2025)</span></div></li>
+    <li><b>Efficient adaptive computation.</b>
+        Adapting model capacity and computational depth to the available resources and the demands of each input.
+        <div class="key-works"><span class="kw-label">Key works:</span> {% include key_works.html area="efficient" %}</div></li>
+</ul>
 
-<p>I was Competition Track co-chair at NeurIPS in 2021, 2022 and 2023.</p>
-
-
-
-<!-- NEWS -->
 {% include news.html %}
 
-<!-- INTERESTS -->
-<h3> Research Interests </h3>
-<p>
-My research agenda is based on three pillars:
-<ul>
-    <li><b>Decentralized Learning</b>: to enable collaboration across users and sharing knowledge while preserving privacy and distributing computational efforts.</li>
-    <li><b>Continual Learning</b>: to enable continuous knowledge integration allowing models to keep improving without forgetting previously acquired skills, unless on purpose.</li>
-    <li><b>Modular Learning</b>: for creating models that are more reusable, efficient, and maintainable.</li>
-</ul>
-You can read more about my vision for the future of machine learning systems in my {% include link.html name="research statement" href="assets/rs-ciccone.pdf" %}.
-</p>
-
-
-<!-- PERSONAL -->
-<h3>Personal</h3>
-<p>In my spare time, I practice yoga, read novels, and play guitar. When I need to relax, I cook.
-  When I'm not lazy, I go hiking and trekking. When I am sad or happy, I sing. When I can, I travel the world to learn about new cultures.</p>
-<p> If you want to discuss anything or just connect, please drop me an email or reach me on Twitter or Linkedin!</p>
+{% assign selected_papers = site.data.conferences | concat: site.data.journals | concat: site.data.workshops | where: "selected", true %}
+{% include papers_list.html title="Selected publications" papers=selected_papers tldr=true variant="selected" %}
+<p><a href="papers.html">All publications &rarr;</a></p>

@@ -1,0 +1,14 @@
+# News shown on the home page, newest first.
+# `text` is Markdown, so links are written as [name](url).
+
+- date: "Oct 2026"
+  text: "New preprint with Mansi Sakarvadia and Colin Raffel: [Initialization Improves LLM-Driven Discovery](https://arxiv.org/abs/2610.00707)."
+
+- date: "Jun 2026"
+  text: "Three papers accepted at ICML 2026: [TokSuite](https://arxiv.org/abs/2512.20757) (Oral), [FlexRank](https://arxiv.org/abs/2602.02680) (Spotlight), and [Recycling LoRAs](https://arxiv.org/abs/2602.12323)."
+
+- date: "Feb 2026"
+  text: "Invited talk at the Learning from Heterogeneous Sources Workshop at the [Simons Institute](assets/talks/simons-fl_feb2026.pdf) in Berkeley on heterogeneity in Federated, Continual, and Modular Learning."
+
+- date: "Dec 2025"
+  text: "We presented the NeurIPS 2025 tutorial on [Model Merging: Theory, Practice and Applications](https://neurips.cc/virtual/2025/loc/san-diego/109593) with Malikeh Ehghaghi and Colin Raffel, to an audience of 800+ ([slides](assets/talks/merging-tutorial-neurips2025.pdf))."

@@ -1,55 +1,23 @@
-<header>
-    <h1 align="middle">{{ site.author.name }}</h1>
-
-    <!-- Picture + Links + News -->
-    <div align="middle" style="margin-bottom: 10px">
-
-        <!-- Portrait -->
-        <img src="images/portrait.jpg" alt="Portrait" WIDTH=220 style="margin-bottom: 8px;border-radius:50%!important;">
-
-        <div style="margin-bottom: 6px;">name.surname AT vectorinstitute.ai</div>
-
-        <!-- CV -->
-        <a href="assets/cv-ciccone.pdf" onclick="_gaq.push(['_trackEvent', 'Click', 'CV Clicked']);" style="margin-right:14px;">
-            <i class="ai ai-cv" style="font-size: 32px;"></i>
-        </a>
-
-        <!-- Github -->
-        <a href="https://github.com/{{ site.author.github }}" onclick="_gaq.push(['_trackEvent', 'Click', 'git Clicked']);" style="margin-right:14px;">
-            <i class="fab fa-github" style="font-size:32px;"></i>
-            <!-- color: #A7A499" -->
-        </a>
-
-        <!-- Scholar -->
-        <a href="https://scholar.google.it/citations?user={{ site.author.scholar }}" onclick="_gaq.push(['_trackEvent', 'Click', 'Scholar Clicked']);" style="margin-right:14px;">
-            <i class="ai ai-google-scholar big-icon" style="font-size:32px;"></i>
-        </a>
-
-        <!-- Twitter -->
-        <a href="https://twitter.com/{{ site.author.twitter }}" onclick="_gaq.push(['_trackEvent', 'Click', 'Twitter Clicked']);" style="margin-right:14px;">
-            <i class="fab fa-twitter" style="font-size:32px;"></i>
-        </a>
-
-        <!-- Linkedin -->
-        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" onclick="_gaq.push(['_trackEvent', 'Click', 'Linkedin Clicked']);">
-            <i class="fab fa-linkedin" style="font-size:32px;"></i>
-        </a>
-        <br>
-        <br>
-    </div>
-
-
-    <!-- Put "nav" here for side bar nav -->
-    <ul class='navbar'>
-    {% for node in site.pages %}
-        {% if page.url == node.url %}
-        <li class="navbar_li" id="selected"><a href="{{node.url}}">{{node.title}}</a></li>
-        {% else %}
-            {% unless page.exclude == true %}
-                <li class="navbar_li"><a href="{{node.url}}">{{node.title}}</a></li>
+<nav class="topnav">
+    <div class="topnav-inner">
+        <a class="site-name" href="/">{% unless page.url == "/" %}{{ site.author.name }}{% endunless %}</a>
+        <ul>
+        {% for node in site.pages %}
+            {% unless node.title %}{% continue %}{% endunless %}
+            {% unless node.exclude == true %}
+            <li><a href="{{ node.url }}"{% if page.url == node.url %} class="active"{% endif %}>{% if node.nav %}{{ node.nav }}{% else %}{{ node.title }}{% endif %}</a></li>
             {% endunless %}
-
-        {% endif %}
-    {% endfor %}
-    </ul>
-</header>
+        {% endfor %}
+            <li><a href="assets/cv-ciccone.pdf">CV</a></li>
+        </ul>
+    </div>
+</nav>
+<script>
+    // Show the menu's bottom hairline only once the page is scrolled.
+    (function () {
+        var nav = document.querySelector('.topnav');
+        function update() { nav.classList.toggle('scrolled', window.scrollY > 4); }
+        window.addEventListener('scroll', update, { passive: true });
+        update();
+    })();
+</script>
