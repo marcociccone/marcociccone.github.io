@@ -1,0 +1,66 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project Overview
+
+Personal academic website for Marco Ciccone, built with Jekyll and deployed via GitHub Pages at `https://marcociccone.github.io`. The site displays research publications, talks, teaching materials, and biographical info.
+
+## Development Commands
+
+```bash
+bundle install           # Install Ruby dependencies
+bundle exec jekyll serve # Local dev server at http://localhost:4000
+bundle exec jekyll build # Build static site to _site/
+```
+
+## Architecture
+
+This is a **data-driven Jekyll site**. Content is stored as YAML data files and rendered via Liquid templates — avoid hardcoding publication data directly into HTML pages.
+
+### Key Data Files (`_data/`)
+
+| File | Purpose |
+|------|---------|
+| `conferences.yml` | Conference and journal papers (main list) |
+| `workshops.yml` | Workshop papers and extended abstracts |
+| `preprints.yml` | Preprints / under-review papers |
+| `journals.yml` | Journal publications (not currently rendered on `papers.html`) |
+| `theses.yml` | PhD/MSc theses |
+| `people.yml` | Author registry — maps short keys (e.g. `ciccone`) to full names and links |
+| `news.yml` | Home-page news, newest first: `date` and Markdown `text` |
+
+### Adding a New Publication
+
+1. Add the author key to `_data/people.yml` if not already present.
+2. Add a BibTeX HTML snippet in `bibtex/` (e.g. `bibtex/lastname2025title.html`).
+3. Add an entry to the appropriate `_data/*.yml` file with fields:
+   - `title`, `venue`, `year`, `link`, `bibtex` (path to BibTeX file)
+   - `authors`: list of keys from `people.yml`
+   - Optional: `appendix`, `award`, `first` (co-first author keys), `senior` (senior advisor keys), `early` (earlier workshop version)
+   - Optional: `selected: true` plus a one-line `tldr` to feature the paper under "Selected publications" on the home page
+   - Optional: `area` (`collaborative`, `modular` or `efficient`) plus a `short` name (e.g. the method name) to list the paper under "Key works" for that research direction on the home page (`_includes/key_works.html`)
+
+### Paper Rendering
+
+[`_includes/papers_list.html`](_includes/papers_list.html) is the core template — it loops over a passed `include.papers` list and:
+- Links each paper title
+- Highlights `site.author.me` (set in `_config.yml` as `ciccone`) among the authors, bold and underlined (`.me` class)
+- Appends `*` for co-first authors (`paper.first`) and `†` for senior advisors (`paper.senior`)
+- Displays venue, year, optional award, and Paper/Appendix/BibTeX links
+- Shows `paper.tldr` when called with `tldr=true` (used for the home page's selected list)
+- Adds `include.variant` as an extra class on the list; `variant="selected"` gives the home page's selected list blue titles (titles are black elsewhere)
+
+Pages like `papers.html` invoke this include by passing filtered data (e.g. `include papers=site.data.conferences`).
+
+### Layout and Navigation
+
+- Single-column layout: `_layouts/default.html`, top nav in `_includes/header.html`, footer in `_includes/footer.html`, all styles in `stylesheets/styles.css` (the `--accent` variable sets the link colour).
+- The nav lists every page with a `title`; an optional `nav:` front-matter key overrides the label (the home page uses `nav: About`). The CV link is added in `header.html`.
+- The CV and research statement are always `assets/cv-ciccone.pdf` and `assets/rs-ciccone.pdf`; replace the files, keep the names.
+
+### `_config.yml` Site-Wide Settings
+
+- `author.me: ciccone` — the key used to bold the site owner in author lists
+- Plugins: `jekyll-sitemap`, `jekyll-redirect-from`
+- Math: MathJax enabled via kramdown config
