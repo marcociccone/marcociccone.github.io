@@ -242,12 +242,25 @@ hr {
   font-size: 15px;
 }
 
-/* Light-blue key-message box, as in the research statement */
+/* Light-blue key-message box, as in the research statement, with a graduation cap on the left */
 .job-market {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   background: #ebf6fe;
   border-left: 3px solid var(--accent);
   padding: 10px 16px;
   margin-bottom: 18px;
+}
+
+.job-market i {
+  flex: none;
+  font-size: 30px;
+  color: var(--accent);
+}
+
+.job-market p {
+  margin: 0;
 }
 
 /* Research directions: one block per direction, with a blue bar and a title line */
@@ -471,6 +484,15 @@ footer.container {
 
   .hero-links {
     justify-content: center;
+  }
+
+  .job-market {
+    gap: 12px;
+    padding: 10px 14px;
+  }
+
+  .job-market i {
+    font-size: 22px;
   }
 
   .directions li {
