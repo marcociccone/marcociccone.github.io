@@ -227,15 +227,15 @@ hr {
   margin-bottom: 10px;
 }
 
+/* Icon-only profile links (each has a title tooltip and an aria-label) */
 .hero-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 4px 18px;
-  margin-bottom: 4px;
-}
-
-.hero-links i {
-  margin-right: 3px;
+  margin: 2px 0 6px;
+  font-size: 25px;
+  line-height: 1;
 }
 
 .hero .email {

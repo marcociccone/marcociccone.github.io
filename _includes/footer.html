@@ -1,9 +1,12 @@
+{%- comment -%} The home page shows the email and profile links in its hero, so its footer leaves them out. {%- endcomment -%}
 <footer class="container">
-    <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }} &middot; name.surname AT vectorinstitute.ai</span>
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}{% unless page.url == "/" %} &middot; name.surname AT vectorinstitute.ai{% endunless %}</span>
+    {% unless page.url == "/" %}
     <span class="footer-links">
         <a href="https://scholar.google.com/citations?user={{ site.author.scholar }}">Scholar</a>
         <a href="https://github.com/{{ site.author.github }}">GitHub</a>
         <a href="https://x.com/{{ site.author.twitter }}">X</a>
         <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
     </span>
+    {% endunless %}
 </footer>
