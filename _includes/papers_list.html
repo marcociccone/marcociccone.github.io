@@ -3,7 +3,7 @@
     title  - section heading
     papers - list of papers from _data/*.yml
     tldr   - if true, show each paper's one-line `tldr` summary
-    variant - optional extra CSS class on the list (e.g. "selected" for the home page)
+    variant - optional extra CSS class on the list; "selected" (home page) also drops the Paper/BibTeX links
 {% endcomment %}
 {% assign people = site.data.people %}
 
@@ -44,12 +44,15 @@
             {% if paper.early.link %}
                 <span class="early">Earlier version: <a href="{{ paper.early.link }}">{{ paper.early.venue }}</a></span>
             {% endif %}
+            {%- comment -%} The home page's selected list skips these: the title already links to the paper. {%- endcomment -%}
+            {% unless include.variant == "selected" %}
             <span class="paper-links">
                 {%- if paper.link %}<a href="{{ paper.link }}">Paper</a>{% endif %}
                 {% if paper.appendix %}<a href="{{ paper.appendix }}">Appendix</a>{% endif %}
                 {% if paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
                 {% if paper.award contains "<a" %}{{ paper.award | replace: "</br>", "" | replace: "[", "" | replace: "]", "" }}{% endif -%}
             </span>
+            {% endunless %}
         </div>
         {% if include.tldr and paper.tldr %}<blockquote class="paper-tldr">{{ paper.tldr }}</blockquote>{% endif %}
     </div>
