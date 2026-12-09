@@ -337,15 +337,7 @@ hr {
   margin-bottom: 2px;
 }
 
-/* Black titles; blue (as in the CV) only for the home page's selected list */
-.paper-title a {
-  color: var(--text);
-}
-
-.paper-title a:hover,
-.papers.selected .paper-title a {
-  color: var(--accent);
-}
+/* Paper titles are blue links (as in the CV), underlined on hover like other links */
 
 .paper-authors {
   font-size: 14.5px;

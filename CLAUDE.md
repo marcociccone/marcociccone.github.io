@@ -44,7 +44,7 @@ This is a **data-driven Jekyll site**. Content is stored as YAML data files and 
 ### Paper Rendering
 
 [`_includes/papers_list.html`](_includes/papers_list.html) is the core template — it loops over a passed `include.papers` list and:
-- Links each paper title
+- Links each paper title (blue, the accent colour, as are the tutorial titles on `talks.html`)
 - Highlights `site.author.me` (set in `_config.yml` as `ciccone`) among the authors, bold and underlined (`.me` class)
 - Appends `*` for co-first authors (`paper.first`) and `†` for senior advisors (`paper.senior`)
 - Displays venue, year, optional award, and Appendix/BibTeX links (no separate Paper link: the title links to the paper)
