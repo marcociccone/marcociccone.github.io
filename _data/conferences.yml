@@ -2,7 +2,7 @@
   venue: "ICML"
   year: 2026
   link: "https://arxiv.org/abs/2512.20757"
-  talk: "https://icml.cc/virtual/2026/oral/71141"
+  talk: "https://slideslive.com/39083719/toksuite-measuring-the-impact-of-tokenizer-choice-on-language-model-behavior"
   appendix:
   bibtex: "bibtex/altintas2025toksuite.html"
   award: "Oral"

@@ -41,7 +41,7 @@
             {%- comment -%} Short venues read "ICML 2026"; longer ones keep a comma before the year. {%- endcomment -%}
             <span class="venue">{{ paper.venue }}{% if paper.venue contains " " %},{% endif %} {{ paper.year }}</span>
             {% if paper.award and paper.award contains "<a" %}{% elsif paper.award %}<span class="award">{{ paper.award | strip_html }}</span>{% endif %}
-            {% if paper.talk %}<a class="talk" href="{{ paper.talk }}"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Talk</a>{% endif %}
+            {% if paper.talk %}<a class="bubble" href="{{ paper.talk }}"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Talk</a>{% endif %}
             {% if paper.early.link %}
                 <span class="early">Earlier version: <a href="{{ paper.early.link }}">{{ paper.early.venue }}</a></span>
             {% endif %}
