@@ -377,6 +377,13 @@ hr {
   vertical-align: 1px;
 }
 
+/* An award with an award_link links to the announcement */
+a.award:hover,
+a.award:focus {
+  text-decoration: none;
+  background: #ffe2b8;
+}
+
 /* Light-blue bubble buttons next to the award: Talk (the `talk` field) and, on the talks page, Slides */
 .bubble {
   display: inline-block;
