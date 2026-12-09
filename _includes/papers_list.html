@@ -30,7 +30,7 @@
             {% if paper.advisors %}
                 {% assign advisors = '' | split: '' %}
                 {% for key in paper.advisors %}
-                    {% assign adv = people[key].title | append: people[key].name %}
+                    {% if people[key].title %}{% assign adv = people[key].title | append: " " | append: people[key].name %}{% else %}{% assign adv = people[key].name %}{% endif %}
                     {% assign advisors = advisors | push: adv %}
                 {% endfor %}
                 &middot; Advised by {{ advisors | join: ", " }}
