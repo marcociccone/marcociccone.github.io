@@ -38,7 +38,7 @@ This is a **data-driven Jekyll site**. Content is stored as YAML data files and 
    - `title`, `venue`, `year`, `link`, `bibtex` (path to BibTeX file)
    - `link` is the arXiv abstract page (`https://arxiv.org/abs/<id>`) whenever the paper is on arXiv; otherwise the publisher page
    - `authors`: list of keys from `people.yml`
-   - Optional: `appendix`, `award`, `first` (co-first author keys), `senior` (senior advisor keys), `early` (earlier workshop version), `talk` and `slides` (URLs of a public recording and slide PDF, shown as blue "Talk" and "Slides" buttons next to the award)
+   - Optional: `appendix`, `award`, `first` (co-first author keys), `senior` (senior advisor keys), `early` (earlier workshop version), `talk`, `slides` and `poster` (URLs of a public recording, slide PDF and poster, shown as blue "Talk", "Slides" and "Poster" buttons next to the award), `press` (`label` and `url` of a media mention, shown as a button with that label)
    - Optional: `selected: true` plus a one-line `tldr` to feature the paper under "Selected publications" on the home page
    - Optional: `area` (`collaborative`, `modular` or `efficient`) plus a `short` name (e.g. the method name) to list the paper under "Key works" for that research direction on the home page (`_includes/key_works.html`)
 

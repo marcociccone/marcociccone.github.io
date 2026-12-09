@@ -4,7 +4,8 @@
   link: "https://marcociccone.github.io/assets/phdthesis-ciccone.pdf"
   appendix:
   bibtex: "bibtex/ciccone2021iterative.html"
-  award: "</br><a href='https://marcociccone.github.io/assets/phd-defense-ciccone.pdf'>[Ph.D Defense Slides]</a>"
+  slides: "assets/phd-defense-ciccone.pdf"
+  award:
   authors: ciccone
   advisors:
     - matteucci

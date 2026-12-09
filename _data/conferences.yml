@@ -401,6 +401,10 @@
   venue: NeurIPS
   year: 2018
   link: https://arxiv.org/abs/1804.07209
+  poster: "assets/posters/naisnet-poster.pdf"
+  press:
+    label: "Import AI"
+    url: "https://jack-clark.net/2018/04/23/import-ai-91-european-countries-unite-for-ai-grant-plan-why-the-future-of-ai-sensing-is-spatial-and-testing-language-ai-with-glue/"
   appendix: http://papers.nips.cc/paper/7566-nais-net-stable-deep-networks-from-non-autonomous-differential-equations-supplemental.zip
   bibtex: bibtex/ciccone2018naisnet.html
   short: "NAIS-Net"
