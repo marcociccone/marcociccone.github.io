@@ -27,7 +27,7 @@
     - ciccone
 
 - title: "Public Information Representation for Adversarial Team Games"
-  venue: "<a href='https://www.cooperativeai.com/neurips-2021/workshop-papers#h.xor1ca7sxmd'>CooperativeAI Workshop</a> - NeurIPS"
+  venue: "CooperativeAI Workshop - NeurIPS"
   year: 2021
   link: https://arxiv.org/abs/2201.10377
   appendix:
@@ -40,7 +40,7 @@
     - gatti
 
 - title: "Cluster-driven Graph Federated Learning over Multiple Domains"
-  venue: "<a href='https://l2id.github.io/'>Learning from Limited and Imperfect Data (L2ID) Workshop</a> - CVPR"
+  venue: "Learning from Limited and Imperfect Data (L2ID) Workshop - CVPR"
   year: 2021
   link: https://arxiv.org/abs/2104.14628
   appendix:
@@ -55,7 +55,7 @@
     - caputo
 
 - title: "N-ROD: a Neuromorphic Dataset for Synthetic-to-Real Domain Adaptation"
-  venue: "<a href='https://tub-rip.github.io/eventvision2021/'>Workshop on Event-based Vision and Smart Cameras</a> - CVPR"
+  venue: "Workshop on Event-based Vision and Smart Cameras - CVPR"
   year: 2021
   link: https://openaccess.thecvf.com/content/CVPR2021W/EventVision/papers/Cannici_N-ROD_A_Neuromorphic_Dataset_for_Synthetic-to-Real_Domain_Adaptation_CVPRW_2021_paper.pdf
   appendix:
@@ -75,7 +75,7 @@
     - planamente
 
 - title: "Asynchronous Convolutional Networks for Object Detection in Neuromorphic Cameras"
-  venue: "<a href='http://rpg.ifi.uzh.ch/CVPR19_event_vision_workshop.html'>Workshop on Event-based Vision and Smart Cameras</a> - CVPR"
+  venue: "Workshop on Event-based Vision and Smart Cameras - CVPR"
   year: 2019
   link: "https://arxiv.org/abs/1805.07931"
   appendix: "https://openaccess.thecvf.com/content_CVPRW_2019/supplemental/Cannici_Asynchronous_Convolutional_Networks_CVPRW_2019_supplemental.pdf"
@@ -88,7 +88,7 @@
     - matteucci
 
 - title: "ReConvNet: Video Object Segmentation with Spatio-Temporal Features Modulation"
-  venue: "<a href='https://davischallenge.org/challenge2018/semisupervised.html'>The 2018 DAVIS Challenge on Video Object Segmentation</a> - CVPR Workshops"
+  venue: "The 2018 DAVIS Challenge on Video Object Segmentation - CVPR Workshops"
   year: 2018
   link: "https://arxiv.org/abs/1806.05510"
   appendix:
