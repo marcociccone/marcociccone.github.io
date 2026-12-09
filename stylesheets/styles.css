@@ -27,6 +27,7 @@
   --rule: #e2e2e2;
   --quote-bg: #f3f4f6;
   --quote-bar: #c9cdd3;
+  --muted: #6b7280;
   --award-text: #8a4b00;
   --award-bg: #fff1dc;
   --width: 780px;
@@ -381,6 +382,20 @@ hr {
   padding: 0 6px 0 4px;
 }
 
+/* Appendix / BibTeX (and Slides / Materials on the talks page): small and grey, secondary to the title */
+.paper-links {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.paper-links a {
+  color: var(--muted);
+}
+
+.paper-links a:hover {
+  color: var(--accent);
+}
+
 .paper-links::before {
   content: "\2014";
   padding: 0 6px;
@@ -390,7 +405,7 @@ hr {
   content: "\00b7";
   display: inline-block;
   padding: 0 6px 0 2px;
-  color: var(--text);
+  color: var(--muted);
 }
 
 /* One-line summary of selected papers: grey quote box */
