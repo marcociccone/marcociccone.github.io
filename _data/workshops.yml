@@ -78,6 +78,7 @@
   venue: "<a href='http://rpg.ifi.uzh.ch/CVPR19_event_vision_workshop.html'>Workshop on Event-based Vision and Smart Cameras</a> - CVPR"
   year: 2019
   link: "https://arxiv.org/abs/1805.07931"
+  talk: "https://www.youtube.com/watch?v=JKRSeg3WrGw"
   appendix: "https://openaccess.thecvf.com/content_CVPRW_2019/supplemental/Cannici_Asynchronous_Convolutional_Networks_CVPRW_2019_supplemental.pdf"
   bibtex: "bibtex/cannici2019async.html"
   award: "<b>Best Paper Award</b>"

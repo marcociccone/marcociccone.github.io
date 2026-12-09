@@ -19,6 +19,7 @@
   venue: "ICML"
   year: 2026
   link: "https://arxiv.org/abs/2602.02680"
+  talk: "https://slideslive.com/39076632/flexrank-nested-lowrank-knowledge-decomposition-for-adaptive-model-deployment"
   appendix:
   bibtex: "bibtex/zaccone2026flexrank.html"
   short: "FlexRank"
@@ -36,6 +37,7 @@
   venue: "ICML"
   year: 2026
   link: "https://arxiv.org/abs/2602.12323"
+  talk: "https://slideslive.com/39066466/realistic-adaptive-merging"
   appendix:
   bibtex: "bibtex/liu2026recycling.html"
   short: "Recycling LoRAs"
@@ -53,6 +55,7 @@
   venue: "ICLR"
   year: 2026
   link: "https://arxiv.org/abs/2602.11451"
+  slides: "https://iclr.cc/media/iclr-2026/Slides/10009450.pdf"
   appendix:
   bibtex: "bibtex/jeddi2026loopformer.html"
   short: "LoopFormer"
@@ -118,6 +121,8 @@
   venue: "ICML"
   year: 2025
   link: "https://arxiv.org/abs/2502.03340"
+  talk: "https://slideslive.com/39039738/interactionaware-gaussian-weighting-for-clustered-federated-learning"
+  slides: "https://icml.cc/media/icml-2025/Slides/44632.pdf"
   appendix:
   bibtex: "bibtex/licciardi2025gwc.html"
   award:
@@ -132,6 +137,8 @@
   venue: "ICLR"
   year: 2025
   link: "https://arxiv.org/abs/2504.02620"
+  talk: "https://slideslive.com/39034051/efficient-model-editing-with-tasklocalized-sparse-finetuning"
+  slides: "https://iclr.cc/media/iclr-2025/Slides/29556.pdf"
   appendix:
   bibtex: "bibtex/iurada2025talos.html"
   short: "TaLoS"
@@ -163,6 +170,8 @@
   venue: "ICML"
   year: 2024
   link: "https://arxiv.org/abs/2406.01116"
+  talk: "https://www.youtube.com/watch?v=ZbNrbHTGDIs"
+  slides: "https://icml.cc/media/icml-2024/Slides/33597.pdf"
   appendix:
   bibtex: "bibtex/fani2024fed3r.html"
   short: "Fed3R"
@@ -178,6 +187,7 @@
   venue: "CVPR"
   year: 2024
   link: "https://arxiv.org/abs/2406.01820"
+  talk: "https://www.youtube.com/watch?v=fhdT3qSe97c"
   appendix:
   bibtex: "bibtex/iurada2024px.html"
   award:
@@ -190,6 +200,7 @@
   venue: "CVPR"
   year: 2024
   link: "https://arxiv.org/abs/2402.19422"
+  talk: "https://www.youtube.com/watch?v=rfQMtFrUas4"
   appendix:
   bibtex: "bibtex/cavagnero2024pem.html"
   award:
@@ -285,6 +296,8 @@
   venue: ICML
   year: 2022
   link: https://arxiv.org/abs/2206.09161
+  talk: "https://slideslive.com/38983577/a-marriage-between-adversarial-team-games-and-2player-games-enabling-abstractions-noregret-learning-and-subgame-solving"
+  slides: "https://icml.cc/media/icml-2022/Slides/17642_SuXXWzo.pdf"
   appendix:
   bibtex: bibtex/carminati2022marriage.html
   award:
@@ -370,6 +383,7 @@
   venue: ECCV
   year: 2020
   link: https://arxiv.org/abs/2001.03455
+  talk: "https://drive.google.com/file/d/19eZ1aeFyQYjBJhROYfimI6B5-cb48xFk/view"
   appendix: https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123650137-supp.pdf
   bibtex: bibtex/cannici2020differentiable.html
   award:
