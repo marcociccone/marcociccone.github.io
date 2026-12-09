@@ -40,7 +40,7 @@
         <div class="paper-meta">
             {%- comment -%} Short venues read "ICML 2026"; longer ones keep a comma before the year. {%- endcomment -%}
             <span class="venue">{{ paper.venue }}{% if paper.venue contains " " %},{% endif %} {{ paper.year }}</span>
-            {% if paper.award and paper.award contains "<a" %}{% elsif paper.award %}<span class="award">{{ paper.award | strip_html }}</span>{% endif %}
+            {% if paper.award and paper.award contains "<a" %}{% elsif paper.award %}<span class="award">{% if paper.award contains "Best Paper" %}<i class="fa-solid fa-trophy" aria-hidden="true"></i> {% endif %}{{ paper.award | strip_html }}</span>{% endif %}
             {% if paper.talk %}<a class="bubble" href="{{ paper.talk }}"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Talk</a>{% endif %}
             {% if paper.slides %}<a class="bubble" href="{{ paper.slides }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Slides</a>{% endif %}
             {% if paper.poster %}<a class="bubble" href="{{ paper.poster }}"><i class="fa-solid fa-image" aria-hidden="true"></i> Poster</a>{% endif %}
