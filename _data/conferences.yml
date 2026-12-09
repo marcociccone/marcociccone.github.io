@@ -51,7 +51,7 @@
 - title: "LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation"
   venue: "ICLR"
   year: 2026
-  link: "https://openreview.net/forum?id=RzYXb5YWBs"
+  link: "https://arxiv.org/abs/2602.11451"
   appendix:
   bibtex: "bibtex/jeddi2026loopformer.html"
   short: "LoopFormer"
@@ -99,7 +99,7 @@
 - title: "Communication-Efficient Heterogeneous Federated Learning with Generalized Heavy-Ball Momentum"
   venue: "TMLR"
   year: 2025
-  link: "https://openreview.net/forum?id=LNoFjcLywb"
+  link: "https://arxiv.org/abs/2311.18578"
   appendix:
   bibtex: "bibtex/zaccone2025ghbm.html"
   short: "GHBM"
@@ -130,7 +130,7 @@
 - title: "Efficient Model Editing with Task-Localized Sparse Fine-tuning"
   venue: "ICLR"
   year: 2025
-  link: "https://openreview.net/forum?id=TDyE2iuvyc"
+  link: "https://arxiv.org/abs/2504.02620"
   appendix:
   bibtex: "bibtex/iurada2025talos.html"
   short: "TaLoS"
@@ -176,7 +176,7 @@
 - title: "Finding Lottery Tickets in Vision Models via Data-driven Spectral Foresight Pruning"
   venue: "CVPR"
   year: 2024
-  link: "https://iurada.github.io/PX"
+  link: "https://arxiv.org/abs/2406.01820"
   appendix:
   bibtex: "bibtex/iurada2024px.html"
   award:
@@ -204,7 +204,7 @@
 - title: "Learning Across Domains and Devices: Style-Driven Source-Free Domain Adaptation in Clustered Federated Learning"
   venue: "WACV"
   year: 2023
-  link: "https://arxiv.org/pdf/2210.02326.pdf"
+  link: "https://arxiv.org/abs/2210.02326"
   appendix:
   bibtex: "bibtex/shenaj2023ladd.html"
   award:
@@ -230,7 +230,7 @@
 - title: "Transient-Fault-Aware Design and Training to Enhance DNNs Reliability with Zero-Overhead"
   venue: "IOLTS"
   year: 2022
-  link: "https://ieeexplore.ieee.org/abstract/document/9897813"
+  link: "https://arxiv.org/abs/2205.14420"
   appendix:
   bibtex: "bibtex/cavagnero2022transient.html"
   award:
@@ -245,7 +245,7 @@
 - title: "Improving Generalization in Federated Learning by Seeking Flat Minima"
   venue: "ECCV"
   year: 2022
-  link: "https://arxiv.org/pdf/2203.11834.pdf"
+  link: "https://arxiv.org/abs/2203.11834"
   appendix:
   bibtex: "bibtex/caldarola2022improving.html"
   short: "FedSAM"
@@ -264,7 +264,7 @@
 - title: "FedDrive: Generalizing Federated Learning to Semantic Segmentation in Autonomous Driving"
   venue: "IROS"
   year: 2022
-  link: "https://arxiv.org/pdf/2202.13670.pdf"
+  link: "https://arxiv.org/abs/2202.13670"
   appendix:
   bibtex: "bibtex/fantauzzo2022feddrive.html"
   award:
@@ -283,7 +283,7 @@
 - title: "A Marriage between Adversarial Team Games and 2-player Games: Enabling Abstractions, No-regret Learning, and Subgame Solving"
   venue: ICML
   year: 2022
-  link: https://arxiv.org/pdf/2206.09161.pdf
+  link: https://arxiv.org/abs/2206.09161
   appendix:
   bibtex: bibtex/carminati2022marriage.html
   award:
@@ -294,12 +294,12 @@
     - gatti
   early:
     venue: NeurIPS 2021 CooperativeAI Workshop
-    link: https://arxiv.org/pdf/2201.10377.pdf
+    link: https://arxiv.org/abs/2201.10377
 
 - title: "Speeding up Heterogeneous Federated Learning with Sequentially Trained Superclients"
   venue: ICPR
   year: 2022
-  link: https://arxiv.org/pdf/2201.10899.pdf
+  link: https://arxiv.org/abs/2201.10899
   appendix:
   bibtex: bibtex/zaccone2022speeding.html
   award:
@@ -313,7 +313,7 @@
 - title: "Incremental Learning in Semantic Segmentation from Image Labels"
   venue: CVPR
   year: 2022
-  link: https://arxiv.org/pdf/2112.01882.pdf
+  link: https://arxiv.org/abs/2112.01882
   appendix:
   bibtex: bibtex/cermelli2022wilson.html
   award:
@@ -331,7 +331,7 @@
 - title: "DA4Event: towards bridging the Sim-to-Real Gap for Event Cameras using Domain Adaptation"
   venue: IROS + RAL
   year: 2021
-  link: https://arxiv.org/pdf/2103.12768.pdf
+  link: https://arxiv.org/abs/2103.12768
   appendix:
   bibtex: bibtex/planamente2021da4event.html
   award:
@@ -352,7 +352,7 @@
 - title: "Multi-Agent Coordination in Adversarial Environments through Signal Mediated Strategies"
   venue: AAMAS
   year: 2021
-  link: https://arxiv.org/pdf/2102.05026.pdf
+  link: https://arxiv.org/abs/2102.05026
   appendix:
   bibtex: bibtex/cacciamani2021multiagent.html
   award:
@@ -368,7 +368,7 @@
 - title: "A Differentiable Recurrent Surface for Asynchronous Event-Based Data"
   venue: ECCV
   year: 2020
-  link: https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123650137.pdf
+  link: https://arxiv.org/abs/2001.03455
   appendix: https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123650137-supp.pdf
   bibtex: bibtex/cannici2020differentiable.html
   award:
@@ -381,7 +381,7 @@
 - title: "Attention Mechanisms for Object Recognition with Event-Based Cameras"
   venue: WACV
   year: 2019
-  link: https://arxiv.org/pdf/1807.09480.pdf
+  link: https://arxiv.org/abs/1807.09480
   appendix:
   bibtex: bibtex/cannici2019attention.html
   award:
@@ -394,7 +394,7 @@
 - title: "NAIS-Net: Stable Deep Networks from Non-Autonomous Differential Equations"
   venue: NeurIPS
   year: 2018
-  link: http://papers.nips.cc/paper/7566-nais-net-stable-deep-networks-from-non-autonomous-differential-equations.pdf
+  link: https://arxiv.org/abs/1804.07209
   appendix: http://papers.nips.cc/paper/7566-nais-net-stable-deep-networks-from-non-autonomous-differential-equations-supplemental.zip
   bibtex: bibtex/ciccone2018naisnet.html
   short: "NAIS-Net"

@@ -36,6 +36,7 @@ This is a **data-driven Jekyll site**. Content is stored as YAML data files and 
 2. Add a BibTeX HTML snippet in `bibtex/` (e.g. `bibtex/lastname2025title.html`).
 3. Add an entry to the appropriate `_data/*.yml` file with fields:
    - `title`, `venue`, `year`, `link`, `bibtex` (path to BibTeX file)
+   - `link` is the arXiv abstract page (`https://arxiv.org/abs/<id>`) whenever the paper is on arXiv; otherwise the publisher page
    - `authors`: list of keys from `people.yml`
    - Optional: `appendix`, `award`, `first` (co-first author keys), `senior` (senior advisor keys), `early` (earlier workshop version)
    - Optional: `selected: true` plus a one-line `tldr` to feature the paper under "Selected publications" on the home page

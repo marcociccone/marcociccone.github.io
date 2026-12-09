@@ -17,7 +17,7 @@
 - title: "Window-based Model Averaging Improves Generalization in Heterogeneous Federated Learning"
   venue: "WiCV @ ICCV"
   year: 2023
-  link: https://openaccess.thecvf.com/content/ICCV2023W/WiCV/html/Caldarola_Window-Based_Model_Averaging_Improves_Generalization_in_Heterogeneous_Federated_Learning_ICCVW_2023_paper.html
+  link: https://arxiv.org/abs/2310.01366
   appendix:
   bibtex: "bibtex/caldarola2023window.html"
   award:
@@ -42,7 +42,7 @@
 - title: "Cluster-driven Graph Federated Learning over Multiple Domains"
   venue: "<a href='https://l2id.github.io/'>Learning from Limited and Imperfect Data (L2ID) Workshop</a> - CVPR"
   year: 2021
-  link: https://openaccess.thecvf.com/content/CVPR2021W/LLID/papers/Caldarola_Cluster-Driven_Graph_Federated_Learning_Over_Multiple_Domains_CVPRW_2021_paper.pdf
+  link: https://arxiv.org/abs/2104.14628
   appendix:
   bibtex: "bibtex/caldarola2021FedCG.html"
   award:
@@ -77,7 +77,7 @@
 - title: "Asynchronous Convolutional Networks for Object Detection in Neuromorphic Cameras"
   venue: "<a href='http://rpg.ifi.uzh.ch/CVPR19_event_vision_workshop.html'>Workshop on Event-based Vision and Smart Cameras</a> - CVPR"
   year: 2019
-  link: "https://openaccess.thecvf.com/content_CVPRW_2019/papers/EventVision/Cannici_Asynchronous_Convolutional_Networks_for_Object_Detection_in_Neuromorphic_Cameras_CVPRW_2019_paper.pdf"
+  link: "https://arxiv.org/abs/1805.07931"
   appendix: "https://openaccess.thecvf.com/content_CVPRW_2019/supplemental/Cannici_Asynchronous_Convolutional_Networks_CVPRW_2019_supplemental.pdf"
   bibtex: "bibtex/cannici2019async.html"
   award: "<b>Best Paper Award</b>"
@@ -90,7 +90,7 @@
 - title: "ReConvNet: Video Object Segmentation with Spatio-Temporal Features Modulation"
   venue: "<a href='https://davischallenge.org/challenge2018/semisupervised.html'>The 2018 DAVIS Challenge on Video Object Segmentation</a> - CVPR Workshops"
   year: 2018
-  link: "https://arxiv.org/pdf/1806.05510.pdf"
+  link: "https://arxiv.org/abs/1806.05510"
   appendix:
   bibtex: "bibtex/lattari2018reconvnet.html"
   award:
@@ -107,7 +107,7 @@
 - title: "Multi-View Stereo with Single-View Semantic Mesh Refinement"
   venue: "3D Reconstruction Meets Semantic Workshop - ICCV"
   year: 2017
-  link: "https://openaccess.thecvf.com/content_ICCV_2017_workshops/papers/w13/Romanoni_Multi-View_Stereo_with_ICCV_2017_paper.pdf"
+  link: "https://arxiv.org/abs/1708.04907"
   appendix:
   bibtex: "bibtex/romanoni2017multiview.html"
   award:
@@ -120,7 +120,7 @@
 - title: "ReSeg: A Recurrent Neural Network-based Model for Semantic Segmentation"
   venue: "DeepVision Workshop - CVPR"
   year: 2016
-  link: "https://www.cv-foundation.org/openaccess/content_cvpr_2016_workshops/w12/papers/Visin_ReSeg_A_Recurrent_CVPR_2016_paper.pdf"
+  link: "https://arxiv.org/abs/1511.07053"
   appendix:
   bibtex: "bibtex/visin2016reseg.html"
   award: "<b>Best Paper Award</b>"
