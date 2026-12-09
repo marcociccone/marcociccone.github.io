@@ -1,3 +1,20 @@
+- title: "Improving Deep Neural Network Reliability via Transient-Fault-Aware Design and Training"
+  venue: "IEEE TETC"
+  year: 2025
+  link: "https://ieeexplore.ieee.org/document/10836186"
+  appendix:
+  bibtex: "bibtex/santos2025improving.html"
+  award:
+  authors:
+    - santos
+    - cavagnero
+    - ciccone
+    - averta
+    - kritikakou
+    - sentieys
+    - rech
+    - tommasi
+
 - title: "Resource-Efficient Personalization in Federated Learning with Closed-Form Classifiers"
   venue: "IEEE Access"
   year: 2025

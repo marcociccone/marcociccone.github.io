@@ -22,10 +22,10 @@ This is a **data-driven Jekyll site**. Content is stored as YAML data files and 
 
 | File | Purpose |
 |------|---------|
-| `conferences.yml` | Conference and journal papers (main list) |
+| `conferences.yml` | Main list: conference papers and top-venue journal papers |
 | `workshops.yml` | Workshop papers and extended abstracts |
 | `preprints.yml` | Preprints / under-review papers |
-| `journals.yml` | Journal publications (not currently rendered on `papers.html`) |
+| `journals.yml` | Other journal papers (IEEE Access, TETC), shown after the main list; TPAMI, TMLR and RA-L are in `conferences.yml` |
 | `theses.yml` | PhD/MSc theses |
 | `people.yml` | Author registry — maps short keys (e.g. `ciccone`) to full names and links |
 | `news.yml` | Home-page news, newest first: `date` and Markdown `text` |

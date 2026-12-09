@@ -360,6 +360,16 @@ rech:
   shortname: "P. Rech"
   affiliation: "Università degli Studi di Trento"
 
+kritikakou:
+  name: "Angeliki Kritikakou"
+  shortname: "A. Kritikakou"
+  affiliation: "Inria"
+
+sentieys:
+  name: "Olivier Sentieys"
+  shortname: "O. Sentieys"
+  affiliation: "Inria"
+
 pistilli:
   name: "Francesca Pistilli"
   shortname: "F. Pistilli"
