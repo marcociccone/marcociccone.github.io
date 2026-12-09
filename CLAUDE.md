@@ -47,9 +47,9 @@ This is a **data-driven Jekyll site**. Content is stored as YAML data files and 
 - Links each paper title
 - Highlights `site.author.me` (set in `_config.yml` as `ciccone`) among the authors, bold and underlined (`.me` class)
 - Appends `*` for co-first authors (`paper.first`) and `†` for senior advisors (`paper.senior`)
-- Displays venue, year, optional award, and Paper/Appendix/BibTeX links
+- Displays venue, year, optional award, and Appendix/BibTeX links (no separate Paper link: the title links to the paper)
 - Shows `paper.tldr` when called with `tldr=true` (used for the home page's selected list)
-- Adds `include.variant` as an extra class on the list; `variant="selected"` gives the home page's selected list blue titles and no Paper/Appendix/BibTeX links (titles are black and the links shown elsewhere)
+- Adds `include.variant` as an extra class on the list; `variant="selected"` drops the Appendix/BibTeX links for the home page's selected list
 
 Pages like `papers.html` invoke this include by passing filtered data (e.g. `include papers=site.data.conferences`).
 
