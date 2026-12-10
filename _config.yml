@@ -1,7 +1,7 @@
 # Site settings
 title:          "Marco Ciccone"
 tagline:        "Machine Learning Researcher, Vector Institute"
-description:    "Marco Ciccone is a Distinguished Postdoctoral Fellow at the Vector Institute working on collaborative and modular machine learning: federated learning, model merging, and adaptive computation."
+description:    "Marco Ciccone is a Distinguished Postdoctoral Fellow at the Vector Institute working on large language models (LLMs) and collaborative, modular machine learning: federated learning, model merging, and adaptive computation."
 baseurl:        "/"
 url:            "https://marcociccone.github.io"
 
