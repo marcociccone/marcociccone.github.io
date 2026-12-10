@@ -64,5 +64,11 @@ Pages like `papers.html` invoke this include by passing filtered data (e.g. `inc
 ### `_config.yml` Site-Wide Settings
 
 - `author.me: ciccone` — the key used to bold the site owner in author lists
+- `title`, `tagline` and `description` — used by `_includes/head.html` for the page `<title>` (home: "title | tagline"; other pages: "page title | title"), the meta description and the link-preview (Open Graph/Twitter) tags; a page can override the description with a `description` front-matter key
+- `defaults` sets `sitemap: false` on `bibtex/` so the BibTeX snippets stay out of the sitemap
+
+### Search and Link Previews
+
+`_includes/head.html` emits the title, meta description, canonical URL, Open Graph/Twitter tags (image: `images/portrait.jpg`) and, on the home page only, a schema.org `Person` JSON-LD block whose `sameAs` lists the Scholar, GitHub, X and LinkedIn profiles from `_config.yml`. The role and employer appear in four places that must be updated together: the hero in `index.html`, `tagline` and `description` in `_config.yml`, and `jobTitle`/`worksFor` in the JSON-LD in `head.html`. Google Analytics 4 (`G-56QXY9KZQR`) is also loaded in `head.html`.
 - Plugins: `jekyll-sitemap`, `jekyll-redirect-from`
 - Math: MathJax enabled via kramdown config
