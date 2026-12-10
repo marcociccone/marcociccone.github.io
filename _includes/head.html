@@ -11,7 +11,44 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ site.title }}</title>
+
+    <!-- Search and link previews -->
+    {% if page.url == "/" %}{% assign page_title = site.title | append: " | " | append: site.tagline %}{% else %}{% assign page_title = page.title | append: " | " | append: site.title %}{% endif %}
+    {% assign page_description = page.description | default: site.description %}
+    <title>{{ page_title | escape }}</title>
+    <meta name="description" content="{{ page_description | escape }}">
+    <meta name="author" content="{{ site.author.name }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:type" content="{% if page.url == "/" %}profile{% else %}website{% endif %}">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ page_title | escape }}">
+    <meta property="og:description" content="{{ page_description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ "/images/portrait.jpg" | absolute_url }}">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@{{ site.author.twitter }}">
+    {% if page.url == "/" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.author.name | jsonify }},
+      "url": {{ "/" | absolute_url | jsonify }},
+      "image": {{ "/images/portrait.jpg" | absolute_url | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "jobTitle": "Distinguished Postdoctoral Fellow",
+      "worksFor": {"@type": "Organization", "name": "Vector Institute", "url": "https://vectorinstitute.ai"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Politecnico di Milano"},
+      "knowsAbout": ["Machine learning", "Federated learning", "Model merging", "Modular deep learning", "Adaptive computation"],
+      "sameAs": [
+        {{ "https://scholar.google.com/citations?user=" | append: site.author.scholar | jsonify }},
+        {{ "https://github.com/" | append: site.author.github | jsonify }},
+        {{ "https://x.com/" | append: site.author.twitter | jsonify }},
+        {{ "https://www.linkedin.com/in/" | append: site.author.linkedin | jsonify }}
+      ]
+    }
+    </script>
+    {% endif %}
 
     <link rel="stylesheet" href="stylesheets/styles.css">
     <link rel="stylesheet" href="stylesheets/extra_min_styles.css">
@@ -34,7 +71,6 @@
         TeX: { equationNumbers: { autoNumber: "AMS" } }
         });
       </script>
-      <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
       <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     {% endif %}

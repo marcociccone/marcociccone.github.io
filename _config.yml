@@ -1,6 +1,7 @@
 # Site settings
 title:          "Marco Ciccone"
-description:    "Academic website"
+tagline:        "Machine Learning Researcher, Vector Institute"
+description:    "Marco Ciccone is a Distinguished Postdoctoral Fellow at the Vector Institute working on collaborative and modular machine learning: federated learning, model merging, and adaptive computation."
 baseurl:        "/"
 url:            "https://marcociccone.github.io"
 
@@ -67,6 +68,15 @@ exclude:
   - command.txt
   - todo.txt
   - CLAUDE.md
+  - old.txt
+  - bibtex/template_bibtex.html
+
+# Keep the BibTeX snippets out of the sitemap
+defaults:
+  - scope:
+      path: "bibtex"
+    values:
+      sitemap: false
 
 enable_anchorjs:    false
 enable_katex:       false
