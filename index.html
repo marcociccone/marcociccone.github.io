@@ -14,8 +14,8 @@ redirect_from:
     <div class="hero-text">
         <h1>Marco Ciccone</h1>
         <div class="role">Distinguished Postdoctoral Fellow, Vector Institute</div>
-        <div class="hero-links">
-            <a href="assets/cv-ciccone.pdf" title="CV" aria-label="CV"><i class="ai ai-cv"></i></a>
+        <div class="hero-links" data-location="hero_icon">
+            <a href="assets/cv-ciccone.pdf" title="CV" aria-label="CV" data-track="cv_click" data-location="hero_icon" data-label="CV (icon)"><i class="ai ai-cv"></i></a>
             <a href="https://scholar.google.com/citations?user={{ site.author.scholar }}" title="Google Scholar" aria-label="Google Scholar"><i class="fab fa-google-scholar"></i></a>
             <a href="https://github.com/{{ site.author.github }}" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
             <a href="https://x.com/{{ site.author.twitter }}" title="X" aria-label="X"><i class="fab fa-x-twitter"></i></a>
@@ -25,17 +25,17 @@ redirect_from:
     </div>
 </div>
 
-<div class="job-market">
+<div class="job-market" data-location="job_market_banner">
     <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
     <p>
         <b>I am on the academic job market (2026&ndash;2027)</b>, and I am also open to industry research roles closely aligned with my research.
-        Here are my {% include link.html name="CV" href="assets/cv-ciccone.pdf" %} and
-        {% include link.html name="research statement" href="assets/rs-ciccone.pdf" %}.
+        Here are my {% include link.html name="CV" href="assets/cv-ciccone.pdf" track="cv_click" location="job_market_banner" %} and
+        {% include link.html name="research statement" href="assets/rs-ciccone.pdf" track="research_statement_click" location="job_market_banner" %}.
         Please get in touch if you think I would be a good fit for your department or team.
     </p>
 </div>
 
-<p>
+<p data-location="bio">
     I work with {% include link.html name="Colin Raffel" href="https://colinraffel.com" %} at the
     {% include link.html name="Vector Institute" href="https://vectorinstitute.ai" %} in Toronto.
     Before, I was an {% include link.html name="ELLIS" href="https://ellis.eu/" %} Postdoctoral Researcher at Politecnico di Torino and University College London (UCL).
@@ -58,15 +58,15 @@ redirect_from:
     <li><div class="direction-title">Collaborative learning</div>
         Improving generalization, convergence speed, and communication efficiency in <i>realistic</i> decentralized training,
         where clients (devices, institutions, or compute clusters) participate intermittently, with heterogeneous data and compute.
-        <div class="key-works"><span class="kw-label">Key works:</span> {% include key_works.html area="collaborative" %}</div></li>
+        <div class="key-works" data-location="key_works_collaborative"><span class="kw-label">Key works:</span> {% include key_works.html area="collaborative" %}</div></li>
     <li><div class="direction-title">Modular model development</div>
         Bringing modular design to machine learning, so that data sources can be added, rebalanced, replaced, or excluded
         without retraining the whole model from scratch, and components trained by different people can be reused and combined.
-        <div class="key-works"><span class="kw-label">Key works:</span> {% include key_works.html area="modular" %} <span class="kw"><a href="https://neurips.cc/virtual/2025/loc/san-diego/109593">Model Merging Tutorial</a> (NeurIPS 2025)</span> <span class="kw"><a href="https://sites.google.com/view/mcdc2025/home">Modularity Workshop</a> (ICLR 2025)</span></div></li>
+        <div class="key-works" data-location="key_works_modular"><span class="kw-label">Key works:</span> {% include key_works.html area="modular" %} <span class="kw"><a href="https://neurips.cc/virtual/2025/loc/san-diego/109593" data-paper-action="tutorial">Model Merging Tutorial</a> (NeurIPS 2025)</span> <span class="kw"><a href="https://sites.google.com/view/mcdc2025/home" data-paper-action="workshop">Modularity Workshop</a> (ICLR 2025)</span></div></li>
     <li><div class="direction-title">Efficient and adaptive computation</div>
         Making models <i>elastic</i>, so that a single model adapts its capacity and computational depth to the available resources
         and the demands of each input, instead of training a separate model for every deployment budget.
-        <div class="key-works"><span class="kw-label">Key works:</span> {% include key_works.html area="efficient" %}</div></li>
+        <div class="key-works" data-location="key_works_efficient"><span class="kw-label">Key works:</span> {% include key_works.html area="efficient" %}</div></li>
 </ul>
 
 {% include news.html %}

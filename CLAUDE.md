@@ -69,6 +69,6 @@ Pages like `papers.html` invoke this include by passing filtered data (e.g. `inc
 
 ### Search and Link Previews
 
-`_includes/head.html` emits the title, meta description, canonical URL, Open Graph/Twitter tags (image: `images/portrait.jpg`) and, on the home page only, a schema.org `Person` JSON-LD block whose `sameAs` lists the Scholar, GitHub, X and LinkedIn profiles from `_config.yml`. The role and employer appear in four places that must be updated together: the hero in `index.html`, `tagline` and `description` in `_config.yml`, and `jobTitle`/`worksFor` in the JSON-LD in `head.html`. Google Analytics 4 (`G-56QXY9KZQR`) is also loaded in `head.html`.
+`_includes/head.html` emits the title, meta description, canonical URL, Open Graph/Twitter tags (image: `images/portrait.jpg`) and, on the home page only, a schema.org `Person` JSON-LD block whose `sameAs` lists the Scholar, GitHub, X and LinkedIn profiles from `_config.yml`. The role and employer appear in four places that must be updated together: the hero in `index.html`, `tagline` and `description` in `_config.yml`, and `jobTitle`/`worksFor` in the JSON-LD in `head.html`. Google Analytics 4 (`analytics.google.tracking_id` in `_config.yml`) is loaded in `head.html` on the production hostname only (append `?ga_debug=1` for local dry-run logging or GA4 DebugView), with centralized click and email-copy event tracking in `javascripts/analytics.js`.
 - Plugins: `jekyll-sitemap`, `jekyll-redirect-from`
 - Math: MathJax enabled via kramdown config

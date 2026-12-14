@@ -5,24 +5,24 @@ description: "Talks, tutorials and teaching by Marco Ciccone (Vector Institute),
 ---
 {% assign people = site.data.people %}
 <h2 id="tutorials">Tutorials</h2>
-<div class="papers">
-    <div class="paper">
-        <div class="paper-title"><a href="https://neurips.cc/virtual/2025/loc/san-diego/109593">Model Merging: Theory, Practice and Applications</a></div>
+<div class="papers" data-location="talks_tutorials">
+    <div class="paper" data-paper-title="Model Merging: Theory, Practice and Applications">
+        <div class="paper-title"><a href="https://neurips.cc/virtual/2025/loc/san-diego/109593" data-paper-action="tutorial">Model Merging: Theory, Practice and Applications</a></div>
         <div class="paper-authors"><span class="me">Marco Ciccone</span>, {{ people.ehghaghi.name }}, {{ people.raffel.name }}</div>
         <div class="paper-meta">
             <span class="venue">NeurIPS 2025</span> <span class="award">Tutorial</span>
-            <a class="bubble" href="https://slideslive.com/39055648/model-merging-foundations-practice-and-applications"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Talk</a>
-            <a class="bubble" href="assets/talks/merging-tutorial-neurips2025.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Slides</a>
+            <a class="bubble" href="https://slideslive.com/39055648/model-merging-foundations-practice-and-applications" data-paper-action="talk"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Talk</a>
+            <a class="bubble" href="assets/talks/merging-tutorial-neurips2025.pdf" data-paper-action="slides"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Slides</a>
         </div>
     </div>
-    <div class="paper">
-        <div class="paper-title"><a href="https://github.com/m2lschool/tutorials2022">Graph Neural Networks (Colab lab)</a></div>
+    <div class="paper" data-paper-title="Graph Neural Networks (Colab lab)">
+        <div class="paper-title"><a href="https://github.com/m2lschool/tutorials2022" data-paper-action="tutorial">Graph Neural Networks (Colab lab)</a></div>
         <div class="paper-meta">
             <span class="venue">Mediterranean Machine Learning (M2L) School 2022</span> &middot; Lab instructor
         </div>
     </div>
-    <div class="paper">
-        <div class="paper-title"><a href="https://github.com/m2lschool/tutorials2021">Variational Auto-Encoders (Colab lab)</a></div>
+    <div class="paper" data-paper-title="Variational Auto-Encoders (Colab lab)">
+        <div class="paper-title"><a href="https://github.com/m2lschool/tutorials2021" data-paper-action="tutorial">Variational Auto-Encoders (Colab lab)</a></div>
         <div class="paper-meta">
             <span class="venue">Mediterranean Machine Learning (M2L) School 2021</span> &middot; Lab instructor
         </div>
@@ -30,7 +30,7 @@ description: "Talks, tutorials and teaching by Marco Ciccone (Vector Institute),
 </div>
 
 <h2>Invited Talks</h2>
-<ul>
+<ul data-location="talks_invited">
     <li>{% include link.html name="The Many Faces of Heterogeneity: Federated, Continual, and Modular Learning" href="assets/talks/simons-fl_feb2026.pdf" %}, Simons Institute, Feb 2026</li>
     <li>{% include link.html name="BOOM: Scaling LLMs Training Across Public Supercomputers" href="assets/talks/boom-scaling-laws-workshop_2025.pdf" %}, 8th Scaling Laws Workshop, NeurIPS 2025</li>
     <li>{% include link.html name="Accelerating Convergence in real-world Federated Learning" href="assets/talks/vector-pres_2024.pdf" %}, Vector Institute 2024</li>
@@ -39,12 +39,12 @@ description: "Talks, tutorials and teaching by Marco Ciccone (Vector Institute),
 </ul>
 
 <h2>Deep Learning 2017/2018 (Ph.D course)</h2>
-<ul>
+<ul data-location="talks_teaching">
     <li>{% include link.html name="[Guest Lecture] On the importance of depth and skip connections" href="assets/teaching/dl2018/dl2018-talk_skip_depth.pdf" %}</li>
 </ul>
 
 <h2>Cognitive Robotics 2016/2017 (M.Sc course)</h2>
-<ul>
+<ul data-location="talks_teaching">
     <li>{% include link.html name="Course Introduction"  href="assets/teaching/cognitive2017/0-intro-dl.pdf" %}</li>
     <li>{% include link.html name="From Linear Models to Deep Neural Networks" href="assets/teaching/cognitive2017/1-deep-nns.pdf" %}</li>
     <li>{% include link.html name="Convolutional Neural Networks" href="assets/teaching/cognitive2017/2-cnns.pdf" %}</li>

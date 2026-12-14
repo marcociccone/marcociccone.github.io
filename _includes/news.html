@@ -1,7 +1,7 @@
 {% comment %} News items live in _data/news.yml. {% endcomment %}
 {% if site.data.news %}
 <h2>News</h2>
-<div class="news">
+<div class="news" data-location="news">
     {% for item in site.data.news %}
     <div class="news-item">
         <div class="news-date">{{ item.date }}</div>

@@ -2,7 +2,7 @@
 <footer class="container">
     <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}{% unless page.url == "/" %} &middot; name.surname AT vectorinstitute.ai{% endunless %}</span>
     {% unless page.url == "/" %}
-    <span class="footer-links">
+    <span class="footer-links" data-location="footer">
         <a href="https://scholar.google.com/citations?user={{ site.author.scholar }}">Scholar</a>
         <a href="https://github.com/{{ site.author.github }}">GitHub</a>
         <a href="https://x.com/{{ site.author.twitter }}">X</a>

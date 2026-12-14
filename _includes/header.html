@@ -8,7 +8,7 @@
             <li><a href="{{ node.url }}"{% if page.url == node.url %} class="active"{% endif %}>{% if node.nav %}{{ node.nav }}{% else %}{{ node.title }}{% endif %}</a></li>
             {% endunless %}
         {% endfor %}
-            <li><a href="assets/cv-ciccone.pdf">CV</a></li>
+            <li><a href="assets/cv-ciccone.pdf" data-track="cv_click" data-location="top_nav">CV</a></li>
         </ul>
     </div>
 </nav>

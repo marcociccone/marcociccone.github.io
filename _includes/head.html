@@ -1,12 +1,28 @@
-<head><!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-56QXY9KZQR"></script>
+<head>
+    {% assign ga_id = site.analytics.google.tracking_id %}
+    {% if ga_id %}
+    <!-- Google tag (gtag.js) — loads only on production host; pass ?ga_debug=1 for DebugView -->
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-56QXY9KZQR');
+      (function () {
+        var prodHost = {{ site.url | remove: "https://" | remove: "http://" | split: "/" | first | jsonify }};
+        var isProd = location.hostname === prodHost;
+        var debugMode = new URLSearchParams(location.search).get('ga_debug') === '1';
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.__gaEnabled = isProd;
+        window.__gaDebug = debugMode;
+        if (!isProd) return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id={{ ga_id }}';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        var cfg = { transport_type: 'beacon' };
+        if (debugMode) cfg.debug_mode = true;
+        gtag('config', '{{ ga_id }}', cfg);
+      })();
     </script>
+    {% endif %}
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">

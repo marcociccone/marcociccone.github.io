@@ -9,10 +9,10 @@
 
 {% if include.papers and include.papers.size > 0 %}
 <h2>{{ include.title }}</h2>
-<div class="papers{% if include.variant %} {{ include.variant }}{% endif %}">
+<div class="papers{% if include.variant %} {{ include.variant }}{% endif %}" data-location="{% if include.variant == 'selected' %}selected_publications{% else %}papers_page{% endif %}">
     {% for paper in include.papers %}
-    <div class="paper">
-        <div class="paper-title">{% if paper.link %}<a href="{{ paper.link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</div>
+    <div class="paper" data-paper-title="{{ paper.title | escape }}">
+        <div class="paper-title">{% if paper.link %}<a href="{{ paper.link }}" data-paper-action="paper">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</div>
 
         <div class="paper-authors">
             {% assign authors = '' | split: '' %}
@@ -40,13 +40,13 @@
         <div class="paper-meta">
             {%- comment -%} Short venues read "ICML 2026"; longer ones keep a comma before the year. {%- endcomment -%}
             <span class="venue">{{ paper.venue }}{% if paper.venue contains " " %},{% endif %} {{ paper.year }}</span>
-            {% if paper.award and paper.award contains "<a" %}{% elsif paper.award %}{% if paper.award_link %}<a class="award" href="{{ paper.award_link }}">{% else %}<span class="award">{% endif %}{% if paper.award contains "Best Paper" %}<i class="fa-solid fa-trophy" aria-hidden="true"></i> {% endif %}{{ paper.award | strip_html }}{% if paper.award_link %}</a>{% else %}</span>{% endif %}{% endif %}
-            {% if paper.talk %}<a class="bubble" href="{{ paper.talk }}"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Talk</a>{% endif %}
-            {% if paper.slides %}<a class="bubble" href="{{ paper.slides }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Slides</a>{% endif %}
-            {% if paper.poster %}<a class="bubble" href="{{ paper.poster }}"><i class="fa-solid fa-image" aria-hidden="true"></i> Poster</a>{% endif %}
-            {% if paper.press %}<a class="bubble" href="{{ paper.press.url }}"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> {{ paper.press.label }}</a>{% endif %}
+            {% if paper.award and paper.award contains "<a" %}{% elsif paper.award %}{% if paper.award_link %}<a class="award" href="{{ paper.award_link }}" data-paper-action="award">{% else %}<span class="award">{% endif %}{% if paper.award contains "Best Paper" %}<i class="fa-solid fa-trophy" aria-hidden="true"></i> {% endif %}{{ paper.award | strip_html }}{% if paper.award_link %}</a>{% else %}</span>{% endif %}{% endif %}
+            {% if paper.talk %}<a class="bubble" href="{{ paper.talk }}" data-paper-action="talk"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Talk</a>{% endif %}
+            {% if paper.slides %}<a class="bubble" href="{{ paper.slides }}" data-paper-action="slides"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Slides</a>{% endif %}
+            {% if paper.poster %}<a class="bubble" href="{{ paper.poster }}" data-paper-action="poster"><i class="fa-solid fa-image" aria-hidden="true"></i> Poster</a>{% endif %}
+            {% if paper.press %}<a class="bubble" href="{{ paper.press.url }}" data-paper-action="press"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> {{ paper.press.label }}</a>{% endif %}
             {% if paper.early.link %}
-                <span class="early">Earlier version: <a href="{{ paper.early.link }}">{{ paper.early.venue }}</a></span>
+                <span class="early">Earlier version: <a href="{{ paper.early.link }}" data-paper-action="early_version">{{ paper.early.venue }}</a></span>
             {% endif %}
             {%- comment -%}
               The title links to the paper, so there is no separate Paper link. The home page's selected list
@@ -55,8 +55,8 @@
             {% unless include.variant == "selected" %}
             {% if paper.appendix or paper.bibtex or paper.award contains "<a" %}
             <span class="paper-links">
-                {%- if paper.appendix %}<a href="{{ paper.appendix }}">Appendix</a>{% endif %}
-                {% if paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
+                {%- if paper.appendix %}<a href="{{ paper.appendix }}" data-paper-action="appendix">Appendix</a>{% endif %}
+                {% if paper.bibtex %}<a href="{{ paper.bibtex }}" data-paper-action="bibtex">BibTeX</a>{% endif %}
                 {% if paper.award contains "<a" %}{{ paper.award | replace: "</br>", "" | replace: "[", "" | replace: "]", "" }}{% endif -%}
             </span>
             {% endif %}
