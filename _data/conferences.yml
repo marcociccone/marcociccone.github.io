@@ -1,3 +1,15 @@
+- title: "Initialization Improves LLM-Driven Discovery"
+  venue: "ICLR"
+  year: 2027
+  link: "https://arxiv.org/abs/2610.00707"
+  appendix:
+  bibtex: "bibtex/sakarvadia2026initialization.html"
+  award:
+  authors:
+    - sakarvadia
+    - ciccone
+    - raffel
+
 - title: "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior"
   venue: "ICML"
   year: 2026

@@ -1,11 +1,3 @@
-- title: "Initialization Improves LLM-Driven Discovery"
-  venue: "arXiv"
-  year: 2026
-  link: "https://arxiv.org/abs/2610.00707"
-  appendix:
-  bibtex: "bibtex/sakarvadia2026initialization.html"
-  award:
-  authors:
-    - sakarvadia
-    - ciccone
-    - raffel
+# Preprints and papers under review, in the same format as conferences.yml.
+# The "Preprints" section is hidden while this list is empty.
+[]
